@@ -1,0 +1,5 @@
+/* The page slides away and uncovers the footer. Wrap everything above the footer in .site-body.
+   Keep the footer shorter than the screen, and switch this off on phones. */
+.site-body { position: relative; z-index: 1; background: var(--ground); }
+.site-footer { position: sticky; bottom: 0; min-height: 80svh; }
+@media (max-width: 767px) { .site-footer { position: static; min-height: 0; } }
